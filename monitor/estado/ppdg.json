@@ -1,20 +1,20 @@
 {
   "portada": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:22:24+00:00"
   },
   "cursos": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:22:24+00:00"
   },
   "login": {
     "ok": true,
     "motivo": null,
-    "lenta": true,
+    "lenta": false,
     "desde": "2026-12-17T20:12:05+00:00"
   },
   "perfil": {
