@@ -12,52 +12,52 @@
     "desde": "2026-12-17T16:28:43+00:00"
   },
   "login": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
-    "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "ok": true,
+    "motivo": null,
+    "lenta": true,
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "perfil": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "carrito": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "curso_basico": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "curso_liderturno": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "curso_liderservicio": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "curso_supervisor": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "curso_lideroper": {
-    "ok": false,
-    "motivo": "no respondió en 45s",
+    "ok": true,
+    "motivo": null,
     "lenta": false,
-    "desde": "2026-12-17T16:28:43+00:00"
+    "desde": "2026-12-17T20:12:05+00:00"
   },
   "_lentitud": {
     "degradado": false,
