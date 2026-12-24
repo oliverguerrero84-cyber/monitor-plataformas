@@ -903,3 +903,4 @@
 {"cuando": "2026-12-24T01:51:05+00:00", "tipo": "arranque"}
 {"cuando": "2026-12-24T08:43:57+00:00", "tipo": "arranque"}
 {"cuando": "2026-12-24T12:35:11+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Perfil del alumno", "segundos": 5.86, "lenta": true}]}
+{"cuando": "2026-12-24T12:39:22+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Perfil del alumno", "segundos": 0.2, "lenta": false}]}
