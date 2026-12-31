@@ -936,3 +936,4 @@
 {"cuando": "2026-12-31T04:31:37+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Portada", "segundos": 0.33, "lenta": false}, {"pagina": "Inicio de sesión", "segundos": 0.31, "lenta": false}, {"pagina": "Perfil del alumno", "segundos": 0.28, "lenta": false}, {"pagina": "Carrito", "segundos": 0.41, "lenta": false}, {"pagina": "Curso Guardia Básico", "segundos": 0.3, "lenta": false}]}
 {"cuando": "2026-12-31T10:38:26+00:00", "tipo": "arranque"}
 {"cuando": "2026-12-31T13:28:54+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Portada", "segundos": 6.27, "lenta": true}]}
+{"cuando": "2026-12-31T13:33:05+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Portada", "segundos": 0.38, "lenta": false}]}
