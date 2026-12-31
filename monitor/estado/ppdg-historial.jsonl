@@ -931,3 +931,4 @@
 {"cuando": "2026-12-30T17:32:16+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Portada", "segundos": 7.02, "lenta": true}]}
 {"cuando": "2026-12-30T17:36:28+00:00", "tipo": "lentitud", "cambios": [{"pagina": "Portada", "segundos": 0.79, "lenta": false}]}
 {"cuando": "2026-12-30T22:26:39+00:00", "tipo": "arranque"}
+{"cuando": "2026-12-31T03:01:41+00:00", "tipo": "arranque"}
